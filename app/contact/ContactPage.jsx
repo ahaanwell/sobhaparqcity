@@ -2,6 +2,7 @@
 import LeadForm from "@/components/LeadForm";
 import PageHero from "@/components/PageHero";
 import { ExtLink, IntLink } from "@/components/SeoLinks";
+import Link from "next/link";
 import { FaMapMarkerAlt, FaPhoneAlt, FaWhatsapp } from "react-icons/fa";
 
 const PHONE = "+918317452005";
@@ -44,8 +45,8 @@ const requests = [
   [<IntLink key="f" href="/floor-plan">Floor plans</IntLink>, "Unit layouts for each apartment type"],
   [<IntLink key="m" href="/master-plan">Master plan</IntLink>, "How the proposed towers, open areas and roads are planned across the approximately 50-acre site"],
   [<IntLink key="a" href="/amenities">Amenities list</IntLink>, "Planned clubhouse, sports and leisure facilities"],
-  ["Brochure", "The project brochure with key highlights"],
-  ["Loan and payment help", "Booking steps, payment schedules and home loan options"],
+  [<Link key="b" href="/download-brochure" className="seo-internal-link">Brochure</Link>, "The project brochure with key highlights"],
+  ["Loan and payment help", <>Booking steps, <Link href="/payment-plan" className="seo-internal-link">payment schedules</Link> and home loan options</>],
 ];
 
 function ContactPage() {

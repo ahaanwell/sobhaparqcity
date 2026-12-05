@@ -55,6 +55,26 @@ body {
   background: linear-gradient(135deg, #ffd95a 0%, #b8860b 100%);
 }
 
+.seo-internal-link {
+  color: #3764e3;
+  font-weight: 700;
+}
+
+main p a,
+main li a:not(nav a):not(.bg-primary),
+main td a,
+section p a,
+section li a:not(nav a):not(.bg-primary),
+section td a {
+  color: #3764e3;
+}
+
+#blogs a.blog-card-button,
+#blogs a.blog-card-button:hover,
+#blogs a.blog-card-button:visited {
+  color: #fff;
+}
+
 .blog-content h1 {
   font-size: 2rem;
   font-weight: 700;
@@ -92,12 +112,18 @@ body {
 }
 
 .blog-content a {
-  color: #f59e0b;
+  color: #3764e3;
   text-decoration: underline;
 }
 
 .blog-content a:hover {
-  color: #d97706;
+  color: #3764e3;
+}
+
+.blog-content a.seo-internal-link,
+.blog-content a.seo-internal-link:hover {
+  color: #3764e3;
+  font-weight: 700;
 }
 
 .blog-content ul {

@@ -3,6 +3,7 @@ import DownloadActions from "@/components/DownloadActions";
 import MasterPlanClient from "@/components/MasterPlanClient";
 import PageHero from "@/components/PageHero";
 import { ExtLink, IntLink } from "@/components/SeoLinks";
+import Link from "next/link";
 
 function MasterPlanPage() {
   return (
@@ -18,7 +19,7 @@ function MasterPlanPage() {
           <DownloadActions/>
           
 <div className="space-y-6 text-gray-800 mt-6">
-  <p>The <b>master plan</b> explains how the available land is organised for residential buildings and common facilities. It helps buyers understand the relationship between apartment towers, open areas, internal circulation, and shared recreational spaces.</p>
+  <p>The <Link href="/project-plan" className="seo-internal-link">master plan</Link> explains how the available land is organised for residential buildings and common facilities. It helps buyers understand the relationship between apartment towers, open areas, internal circulation, and shared recreational spaces.</p>
   <div className="max-w-2xl mx-auto">
             <div
             
@@ -140,9 +141,9 @@ function MasterPlanPage() {
 
   <h2 className="text-2xl font-bold">Project Phases and Development Status</h2>
 
-  <p>The project website describes <b>Sobha Parq City</b> as being in a pre-launch or Expression of Interest (EOI) stage. The current development and sales status should be confirmed directly through the developer.</p>
+  <p>The project website describes <b>Sobha Parq City</b> as being in a <Link href="/pre-launch-update" className="seo-internal-link">pre-launch</Link> or Expression of Interest (EOI) stage. The current development and sales status should be confirmed directly through the developer.</p>
 
-  <p>The master-plan page mentions <b>July 2031</b> as the proposed possession timeline. However, the launch date information remains unconfirmed, and the official RERA registration number has not been verified.</p>
+  <p>The master-plan page mentions <Link href="/possession-date" className="seo-internal-link">July 2031</Link> as the proposed possession timeline. However, the launch date information remains unconfirmed, and the official <Link href="/rera" className="seo-internal-link">RERA registration</Link> number has not been verified.</p>
 
   <p>Although the website claims RERA and BBMP approvals, buyers should independently check the registration details and applicable sanctioned plans before making a booking decision.</p>
 

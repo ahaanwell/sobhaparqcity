@@ -1,6 +1,7 @@
 import DownloadActions from "@/components/DownloadActions";
 import PageHero from "@/components/PageHero";
 import { ExtLink, IntLink } from "@/components/SeoLinks";
+import Link from "next/link";
 
 const projects = [
   {
@@ -123,7 +124,7 @@ function BangalorePage({ faqs = [] }) {
             Bengaluru is the capital of Karnataka, located on the state’s southeastern plateau. The city is internationally associated with India’s information-technology sector, but its economy also includes start-ups, aerospace, biotechnology, manufacturing, research, professional services and higher education. These varied employment bases draw students and working professionals from across India and support demand for homes in different parts of the metropolitan area.
           </p>
           <p>
-            The city is a collection of distinct neighbourhoods rather than one compact business district. Central Bengaluru combines established commercial areas, civic institutions and historic destinations. The east has major technology and residential clusters around Whitefield, Marathahalli, Panathur and Sarjapur Road; the north includes Hebbal, Yelahanka and airport-side growth areas; the south includes Jayanagar, JP Nagar, Bannerghatta Road and Electronic City. These are broad geographic descriptions: actual commute times depend on the precise address, route and traffic.
+            The city is a collection of distinct neighbourhoods rather than one compact business district. Central Bengaluru combines established commercial areas, civic institutions and historic destinations. The east has major technology and residential clusters around <Link href="/hennur-road-vs-whitefield" className="seo-internal-link">Whitefield</Link>, Marathahalli, Panathur and Sarjapur Road; the <Link href="/north-bangalore-vs-east-bangalore" className="seo-internal-link">north</Link> includes Hebbal, Yelahanka and airport-side growth areas; the south includes Jayanagar, JP Nagar, Bannerghatta Road and Electronic City. These are broad geographic descriptions: actual commute times depend on the precise address, route and traffic.
           </p>
           <p>
             Bengaluru’s climate is shaped by its elevation on the Deccan Plateau, with a monsoon cycle and seasonal changes in rainfall. Parks, lakes and tree-lined areas contribute to the city’s urban character, while rapid growth also makes water availability, drainage, heat, construction and traffic important local planning considerations. Conditions vary between neighbourhoods, so a city-wide description should not replace a site visit.
@@ -238,7 +239,7 @@ function BangalorePage({ faqs = [] }) {
             This website also publishes information about Sobha Parq City, described here as a proposed residential development on Hennur Main Road in North Bengaluru. Check the latest project disclosures and applicable approvals independently, as project details, availability and pricing may change.
           </p>
           <p className="mt-4 leading-7 text-gray-800">
-            Explore the <IntLink href="/">Sobha Parq City overview</IntLink>, review its <IntLink href="/location">location information</IntLink>, or contact us to request current project material.
+            Explore the <IntLink href="/">Sobha Parq City overview</IntLink>, review its <IntLink href="/location">location information</IntLink>, or <Link href="/contact" className="seo-internal-link">contact us</Link> to request current project material.
           </p>
           <div className="mt-5">
             <DownloadActions />

@@ -1,0 +1,45 @@
+# Sobha Parq City - llms.txt
+
+Updated: 2026-12-06
+Primary host: https://www.sobhaparqcity.in
+Sitemap: https://www.sobhaparqcity.in/sitemap.xml
+
+## Purpose
+This file points language models and other automated agents to the main project-information pages on this website. It is a curated guide, not a complete list of the site's pages or blog articles.
+
+## Project summary
+- Project: Sobha Parq City, a proposed residential township on Hennur Main Road, North Bangalore.
+- Developer: Identified on the site as Sobha Group / Sobha Limited.
+- Status: Described on the site as pre-launch. Confirm current status using official project documents.
+- Land area: Approximately 50 acres.
+- Homes: Proposed 1, 2, 3 and 4 BHK apartments; stated sizes range from 750 to 2,600 sq. ft.
+- Starting price: The site lists prices from INR 1.1 crore onwards. Prices and availability are indicative and should be confirmed.
+- Development scale: The site describes approximately 4,463 apartments and 24 wings. Its master-plan page groups 12 towers into 6 blocks; verify all counts and building details against approved plans.
+- Tower height: Project pages describe heights from ground plus 36 to ground plus 42 floors. Confirm the applicable height and basement configuration for each tower from approved plans.
+- Location: Hennur Main Road, North Bangalore, Bengaluru, Karnataka.
+- RERA: The site lists the status as applied. This is not confirmation of registration; check the Karnataka RERA authority for current records.
+- Possession: The site states a planned timeline of 2031. Verify the formal completion and possession commitments in official documents.
+- Amenities and technical specifications: Refer to the relevant pages and confirm proposed facilities, materials and features against the latest official documentation.
+
+## Use guidance
+- Treat project details, prices, approvals and timelines as provisional unless confirmed by current official documents.
+- Prefer the pages below for core project information. The website also publishes blog and area-guide pages, which are intentionally not listed here.
+- Cite the relevant page directly using its canonical URL.
+
+## Primary pages
+- [Home](https://www.sobhaparqcity.in/): Project overview and links to key sections.
+- [Price](https://www.sobhaparqcity.in/price): Indicative apartment prices and configurations.
+- [Floor plan](https://www.sobhaparqcity.in/floor-plan): Proposed apartment types, sizes and floor-plan information.
+- [Master plan](https://www.sobhaparqcity.in/master-plan): Township layout, blocks, towers and wings.
+- [Location](https://www.sobhaparqcity.in/location): Hennur Main Road location and connectivity information.
+- [Amenities](https://www.sobhaparqcity.in/amenities): Information about proposed shared and lifestyle facilities.
+- [About](https://www.sobhaparqcity.in/about): About the project-information website and project.
+- [Contact](https://www.sobhaparqcity.in/contact): Enquiries and contact information.
+
+## Legal
+- [Privacy policy](https://www.sobhaparqcity.in/privacy-policy): Privacy practices.
+- [Disclaimer](https://www.sobhaparqcity.in/disclaimer): Project-information disclaimers.
+
+## Further information
+- [XML sitemap](https://www.sobhaparqcity.in/sitemap.xml)
+- [Robots.txt](https://www.sobhaparqcity.in/robots.txt)

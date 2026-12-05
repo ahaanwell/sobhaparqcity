@@ -131,7 +131,7 @@ export default function LocationSection() {
   <h2 className="text-2xl font-bold">Sobha Parq City Connectivity</h2>
 
   <p>
-    The <strong>Sobha Parq City connectivity</strong> profile is an important consideration for buyers assessing daily commuting options from Hennur Main Road, North Bangalore. The surrounding road network provides routes towards residential neighbourhoods, commercial destinations and major transport corridors. Actual travel distances and journey times will depend on the precise project entrance, destination and prevailing traffic conditions.
+    The <strong><a href="https://www.sobhaparqcity.in/connectivity">Sobha Parq City connectivity</a></strong> profile is an important consideration for buyers assessing daily commuting options from Hennur Main Road, North Bangalore. The surrounding road network provides routes towards residential neighbourhoods, commercial destinations and major transport corridors. Actual travel distances and journey times will depend on the precise project entrance, destination and prevailing traffic conditions.
   </p>
 
   <p>
@@ -141,7 +141,7 @@ export default function LocationSection() {
   <h3 className="text-xl font-bold">Sobha Parqcity Road Connectivity</h3>
 
   <p>
-    The proposed location on Hennur Main Road provides access to roads serving North and North-East Bangalore. Hennur–Bagalur Road, routes towards Nagawara and connections to the Outer Ring Road link the wider area with surrounding residential and commercial destinations.
+    The proposed location on Hennur Main Road provides access to roads serving North and North-East Bangalore. <b><a href="https://www.sobhaparqcity.in/sobha-bagalur">Hennur–Bagalur Road</a></b>, routes towards Nagawara and connections to the Outer Ring Road link the wider area with surrounding residential and commercial destinations.
   </p>
 
   <p>
@@ -230,7 +230,7 @@ export default function LocationSection() {
   <h3 className="text-xl font-bold">Sobha Parq City Location Map</h3>
 
   <p>
-    The Sobha Parq City location map will help prospective buyers identify the project's precise position on Hennur Main Road and understand its relationship with nearby roads, residential neighbourhoods and transport connections. A verified map pin can also help buyers plan site visits and check the routes they would use regularly.
+    The <Link href="/direction" className="seo-internal-link">Sobha Parq City location map</Link> will help prospective buyers identify the project's precise position on Hennur Main Road and understand its relationship with nearby roads, residential neighbourhoods and transport connections. A verified map pin can also help buyers plan site visits and check the routes they would use regularly.
   </p>
 
   <p>

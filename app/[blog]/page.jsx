@@ -60,7 +60,7 @@ export default async function Page({ params }) {
   return (
     <>
       <JsonLd data={schema} />
-      <BlogDetailsPage blogData={blogData} />
+      <BlogDetailsPage blogData={blogData} slug={blog} />
     </>
   );
 }

@@ -96,7 +96,7 @@ export default async function BlogSection() {
                 {blog.slug && (
                   <Link
                     href={`/${blog.slug}`}
-                    className="mt-1 w-full text-center bg-primary text-white font-semibold py-3 rounded-lg transition-colors text-sm"
+                    className="blog-card-button mt-1 w-full text-center bg-primary text-white font-semibold py-3 rounded-lg transition-colors text-sm"
                   >
                     Read More
                   </Link>

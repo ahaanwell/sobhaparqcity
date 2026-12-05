@@ -1,6 +1,7 @@
 /* eslint-disable react/no-unescaped-entities */
 import DownloadActions from "@/components/DownloadActions";
 import PageHero from "@/components/PageHero";
+import Link from "next/link";
 
 function LocationPage() {
   return (
@@ -16,9 +17,9 @@ function LocationPage() {
           <DownloadActions/>
           
 <div className="space-y-6 text-gray-800 mt-6">
-  <p>The <strong>Sobha Parq City Location</strong> on <b>Hennur Main Road, North Bangalore</b>, offers access to an established network of residential neighbourhoods, employment centres, educational institutions, healthcare facilities, and major transport corridors. Developed by <b>Sobha Group</b>, the proposed residential development is positioned within the wider Hennur–Chikkagubbi region, connecting residents to important parts of North and <a href="https://en.wikipedia.org/wiki/Bangalore_East" target="_blank" rel="nofollow noopener noreferrer"><b>East Bangalore</b></a>.</p>
+  <p>The <strong>Sobha Parq City Location</strong> on <b><Link href="/hennur" className="seo-internal-link">Hennur Main Road</Link>, North Bangalore</b>, offers access to an established network of residential neighbourhoods, employment centres, educational institutions, healthcare facilities, and major transport corridors. Developed by <b>Sobha Group</b>, the proposed residential development is positioned within the wider Hennur–Chikkagubbi region, connecting residents to important parts of North and <a href="https://en.wikipedia.org/wiki/Bangalore_East" target="_blank" rel="nofollow noopener noreferrer"><b>East Bangalore</b></a>.</p>
 
-  <p>The location benefits from road connections towards Hebbal, Thanisandra, Yelahanka, and the Outer Ring Road. Its proximity to the airport corridor and proposed metro infrastructure also makes it relevant for buyers evaluating long-term residential convenience and connectivity.</p>
+  <p>The location benefits from <Link href="/connectivity" className="seo-internal-link">road connections</Link> towards <Link href="/hennur-road-vs-hebbal" className="seo-internal-link">Hebbal</Link>, <Link href="/hennur-road-vs-thanisandra" className="seo-internal-link">Thanisandra</Link>, <Link href="/hennur-road-vs-yelahanka" className="seo-internal-link">Yelahanka</Link>, and the <Link href="/hennur-road-vs-outer-ring-road" className="seo-internal-link">Outer Ring Road</Link>. Its proximity to the airport corridor and proposed metro infrastructure also makes it relevant for buyers evaluating long-term residential convenience and connectivity.</p>
   <img width={1000} height={664}
               className="w-full lg:w-1/2 m-auto mb-6"
               src="/images/map-view.webp"
@@ -70,7 +71,7 @@ function LocationPage() {
 
   <h2 className="text-2xl font-bold">IT Parks and Employment Hubs Near Sobha Parq City</h2>
 
-  <p>The Hennur region benefits from its road connections to several employment centres in North Bangalore. This is relevant for professionals looking for residential properties within reach of their workplaces.</p>
+  <p>The Hennur region benefits from its road connections to several employment centres and <Link href="/office" className="seo-internal-link">office destinations</Link> in North Bangalore. This is relevant for professionals looking for residential properties within reach of their workplaces.</p>
 
   <div className="overflow-x-auto">
     <table className="w-full border-collapse border border-gray-300">

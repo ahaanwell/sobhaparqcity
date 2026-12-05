@@ -1,5 +1,6 @@
 /* eslint-disable react/no-unescaped-entities */
 import { IntLink, ExtLink } from "./SeoLinks";
+import Link from "next/link";
 
 export const amenitiesData = [
   { id: 1,  name: "Gymnasium",           image: "/images/amenities/gym.svg" },
@@ -42,7 +43,7 @@ export default function AmenitiesSection() {
   </p>
 
   <p>
-    For homebuyers evaluating Sobha Parq City, amenities are an important consideration alongside apartment layouts, project specifications and the overall master plan. Facilities designed for recreation, fitness, relaxation and community interaction can contribute to a convenient residential environment. However, the specific amenities proposed for Sobha Parq City should be confirmed through the developer's official brochure and approved project documents before individual facilities are described as included.
+    For homebuyers evaluating Sobha Parq City, amenities are an important consideration alongside apartment layouts, project specifications and the overall master plan. Facilities designed for recreation, fitness, relaxation and community interaction can contribute to a convenient residential environment. However, the specific amenities proposed for Sobha Parq City should be confirmed through the developer's <Link href="/download-brochure" className="seo-internal-link">official brochure</Link> and approved project documents before individual facilities are described as included.
   </p>
 </div>
 

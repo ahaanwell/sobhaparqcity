@@ -3,6 +3,7 @@ import DownloadActions from "@/components/DownloadActions";
 import DownloadCostSheetActions from "@/components/DownloadCostSheetActions";
 import PageHero from "@/components/PageHero";
 import { ExtLink, IntLink } from "@/components/SeoLinks";
+import Link from "next/link";
 
 const priceData = [
   { type: "1 BHK", size: "750 sq. ft.", price: "₹1.1 Cr* onwards" },
@@ -25,7 +26,7 @@ function PricePage() {
           <DownloadActions/>
           
 <div className="space-y-6 text-gray-800 mt-6">
-  <p><strong>Sobha Parq City Price</strong> varies according to apartment configuration, size, and the selected unit. Located on <b>Hennur Main Road in North Bangalore</b>, <a href="https://www.sobhaparqcity.in"><strong>Sobha Parq City</strong></a> is an upcoming residential development planned across <b>50 acres</b>. The project offers spacious apartment configurations designed to accommodate different household requirements.</p>
+  <p><strong>Sobha Parq City Price</strong> varies according to apartment configuration, size, and the selected unit. Located on <Link href="/hennur" className="seo-internal-link">Hennur Main Road in North Bangalore</Link>, <a href="https://www.sobhaparqcity.in"><strong>Sobha Parq City</strong></a> is an upcoming residential development planned across <b>50 acres</b>. The project offers spacious <Link href="/apartments" className="seo-internal-link">apartment configurations</Link> designed to accommodate different household requirements.</p>
 
   <p>The indicative starting prices range from ₹1.1 Cr onwards for the listed 1 BHK configuration to ₹4.40 Cr onwards for a 4 BHK apartment. The price difference reflects variations in apartment size and configuration. Buyers evaluating the project can compare the available unit sizes and starting prices to understand which option aligns with their budget and space requirements.</p>
   <img width={1000} height={664}
@@ -133,13 +134,13 @@ function PricePage() {
 
   <h3 className="text-xl font-bold">2 BHK Apartment Price</h3>
 
-  <p>The 2 BHK configuration offers approximately 1,400 sq. ft. of super built-up area, starting at ₹2.38 Cr onwards. This option provides additional residential space compared with the smaller configuration.</p>
+  <p>The <Link href="/2-bhk-apartments-in-hennur-road" className="seo-internal-link">2 BHK configuration</Link> offers approximately 1,400 sq. ft. of super built-up area, starting at ₹2.38 Cr onwards. This option provides additional residential space compared with the smaller configuration.</p>
 
   <p>The indicative price is relevant for buyers who require two bedrooms and a larger apartment layout. The actual cost should be checked against the selected unit and the developer's current price quotation.</p>
 
   <h3 className="text-xl font-bold">3 BHK Apartment Price</h3>
 
-  <p>The 3 BHK apartments are listed with sizes ranging from 1,750 to 1,950 sq. ft. The indicative starting price is ₹2.97 Cr onwards.</p>
+  <p>The <Link href="/3-bhk-apartments-in-hennur-road" className="seo-internal-link">3 BHK apartments</Link> are listed with sizes ranging from 1,750 to 1,950 sq. ft. The indicative starting price is ₹2.97 Cr onwards.</p>
 
   <p>The variation in apartment sizes gives buyers different space options within the same configuration. The final price may depend on the specific unit selected, its area, and the applicable pricing terms.</p>
 
@@ -177,7 +178,7 @@ function PricePage() {
 
   <p>Before proceeding, buyers should request a complete cost breakdown covering applicable taxes, stamp duty, registration charges, and any other additional costs specified by the developer. The payment schedule, booking amount, cancellation terms, and agreement conditions should also be reviewed carefully.</p>
 
-  <p>It is equally important to verify the project's RERA registration number and applicable approvals through official records. The registration details should be available and verified before entering into a booking or sale agreement.</p>
+  <p>It is equally important to verify the project's <Link href="/rera" className="seo-internal-link">RERA registration number</Link> and applicable approvals through official records. The registration details should be available and verified before entering into a booking or sale agreement.</p>
 </div>
 
 <div className="space-y-6 text-gray-800 mt-6">

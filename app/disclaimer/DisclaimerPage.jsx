@@ -1,6 +1,7 @@
 /* eslint-disable react/no-unescaped-entities */
 import PageHero from "@/components/PageHero";
 import { ExtLink, IntLink } from "@/components/SeoLinks";
+import Link from "next/link";
 
 const LAST_UPDATED = "27 October 2026";
 
@@ -69,7 +70,7 @@ function DisclaimerPage() {
             <div>
               <h2 className="text-2xl font-semibold">Information That May Change</h2>
               <p className="mt-4">
-                We review the content periodically, but project plans, commercial terms and regulatory details can change. Information about Sobha Parq City—including the proposed 50-acre site, 12 blocks, 24 wings, approximately 4,463 apartments, a floor structure of 3 basements + ground + 42 floors, prices and 2031 possession timeline—is <strong>preliminary and subject to confirmation</strong>. The currently supplied starting price is ₹1.1 crore; it is not a final offer. In particular:
+                We review the content periodically, but project plans, commercial terms and regulatory details can change.                                 Information about Sobha Parq City—including the proposed 50-acre site, 12 blocks, 24 wings, approximately 4,463 apartments, a floor structure of 3 basements + ground + 42 floors, prices and <Link href="/possession-date" className="seo-internal-link">2031 possession timeline</Link>—is <strong>preliminary and subject to confirmation</strong>. The currently supplied starting price is ₹1.1 crore; it is not a final offer. In particular:
               </p>
               <div className="mt-4 overflow-x-auto">
                 <table className="w-full border-collapse text-left">
@@ -113,7 +114,7 @@ function DisclaimerPage() {
             <div>
               <h2 className="text-2xl font-semibold">Not Investment Advice</h2>
               <p className="mt-4">
-                What we publish about Hennur, <IntLink href="/bangalore">Bengaluru</IntLink>, local infrastructure or the property market is general information, not financial, legal or investment advice. Property prices and rents can rise or fall, and no return or appreciation is guaranteed. Evaluate the property against your own needs and seek independent professional advice before making a decision.
+                What we publish about <Link href="/hennur" className="seo-internal-link">Hennur</Link>, <IntLink href="/bangalore">Bengaluru</IntLink>, local infrastructure or the property market is general information, not financial, legal or investment advice. Property prices and <Link href="/rent" className="seo-internal-link">rents</Link> can rise or fall, and no return or appreciation is guaranteed. Evaluate the property against your own needs and seek independent professional advice before making a decision.
               </p>
             </div>
 

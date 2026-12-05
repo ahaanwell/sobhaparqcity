@@ -2,6 +2,7 @@
 import DownloadActions from "@/components/DownloadActions";
 import PageHero from "@/components/PageHero";
 import { ExtLink, IntLink } from "@/components/SeoLinks";
+import Link from "next/link";
 
 function AmenitiesPage() {
 
@@ -29,7 +30,7 @@ function AmenitiesPage() {
             />
   <h2 className="text-2xl font-bold">Sobha Parq City Amenities and Lifestyle Facilities</h2>
 
-  <p>The project information identifies more than 40 amenities, although a complete, verified facility-wise list has not been provided. The following premium amenity categories describe the facilities buyers may look for when evaluating a luxury residential community. Their actual availability and specifications should be confirmed through the developer's official amenity schedule.</p>
+  <p>The project information identifies more than 40 amenities, although a complete, verified facility-wise list has not been provided. The following premium amenity categories describe the facilities buyers may look for when evaluating a luxury residential community. Their actual availability and specifications should be confirmed through the developer's <Link href="/download-brochure" className="seo-internal-link">official brochure</Link> and amenity schedule.</p>
 
   <h3 className="text-xl font-bold">Clubhouse and Indoor Recreation</h3>
 
@@ -105,7 +106,7 @@ function AmenitiesPage() {
 
   <p>Open areas can serve several purposes, including landscaping, outdoor recreation, pedestrian circulation, and shared outdoor environments. However, the exact distribution of these spaces matters more than the overall percentage alone.</p>
 
-  <p>The master plan should be examined to identify the location of landscaped sections, recreational areas, and other designated open spaces. This provides a clearer understanding of how the proposed outdoor environment relates to the residential towers.</p>
+  <p>The <Link href="/master-plan" className="seo-internal-link">master plan</Link> should be examined to identify the location of landscaped sections, recreational areas, and other designated open spaces. This provides a clearer understanding of how the proposed outdoor environment relates to the residential towers.</p>
 
   <h2 className="text-2xl font-bold">Project Specifications and Amenity Planning</h2>
 

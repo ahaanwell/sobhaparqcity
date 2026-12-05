@@ -1,6 +1,7 @@
 /* eslint-disable react/no-unescaped-entities */
 import PageHero from "@/components/PageHero";
 import { ExtLink, IntLink } from "@/components/SeoLinks";
+import Link from "next/link";
 
 const LAST_UPDATED = "27 October 2026";
 
@@ -96,7 +97,7 @@ function PrivacyPolicyPage() {
               <h2 className="text-2xl font-semibold">Why We Use It</h2>
               <p className="mt-4">Your information is used only to help with your property search, for example to:</p>
               <ul className="mt-4 list-disc space-y-2 pl-6">
-                <li>send the Sobha Parq City <IntLink href="/price">price list</IntLink>, <IntLink href="/floor-plan">floor plans</IntLink>, brochure or cost sheet you asked for;</li>
+                <li>send the Sobha Parq City <IntLink href="/price">price list</IntLink>, <IntLink href="/floor-plan">floor plans</IntLink>, <Link href="/download-brochure" className="seo-internal-link">brochure</Link> or cost sheet you asked for;</li>
                 <li>respond to requests for information or help arrange a <strong>site visit near Hennur Main Road</strong>;</li>
                 <li>answer questions on booking, payment plans and availability; and</li>
                 <li>let you know about launch updates, offers or similar <IntLink href="/bangalore">Sobha projects in Bangalore</IntLink> that suit your needs.</li>

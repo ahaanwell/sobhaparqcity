@@ -2,6 +2,7 @@
 import DownloadActions from "@/components/DownloadActions";
 import PageHero from "@/components/PageHero";
 import { ExtLink, IntLink } from "@/components/SeoLinks";
+import Link from "next/link";
 
 const keyNumbers = [
   { value: "50 Acres*", label: "Proposed site area", href: "/master-plan" },
@@ -93,7 +94,7 @@ function AboutPage() {
             Sobha Group is identified in the project information as the developer. For company background, refer to the <ExtLink href="https://www.sobha.com/">developer's official website</ExtLink>. A developer's wider portfolio should be considered separately from the approvals, specifications and delivery commitments for this particular project.
           </p>
           <p>
-            Sobha Parq City is described as pre-launch, with its RERA status listed as applied and possession planned for 2031. An application is not the same as granted registration. Check the current registration, approvals and documented possession date with the relevant authorities and in the agreement before making a booking decision.
+            Sobha Parq City is described as <Link href="/hennur-new-launch" className="seo-internal-link">pre-launch</Link>, with its RERA status listed as applied and <Link href="/possession-date" className="seo-internal-link">possession planned for 2031</Link>. An application is not the same as granted registration. Check the current registration, approvals and documented possession date with the relevant authorities and in the agreement before making a booking decision.
           </p>
         </section>
 
@@ -102,7 +103,7 @@ function AboutPage() {
             About This Sobha Parq City Information Site
           </h2>
           <p className="mt-4 text-gray-800 leading-7">
-            This website brings together project information to help visitors explore the proposed homes, location, pricing, plans and facilities. It is an independent information and enquiry site, not Sobha Limited's official website. Details can change, so verify project claims directly through official disclosures and written documents before relying on them.
+            This website brings together project information to help visitors explore the proposed homes, location, pricing, plans and facilities. It is an independent information and enquiry site, not Sobha Limited's official website. Details can change, so verify project claims directly through official disclosures and written documents before relying on them. Read the <Link href="/disclaimer" className="seo-internal-link">site disclaimer</Link> for further information.
           </p>
           <p className="mt-4 text-gray-800 leading-7">
             If you would like to request available project material or ask a question, use the <IntLink href="/contact">contact page</IntLink>. You can also review the <IntLink href="/amenities">planned amenities</IntLink> and <IntLink href="/master-plan">master plan information</IntLink>.
