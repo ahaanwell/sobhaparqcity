@@ -1,5 +1,6 @@
 /* eslint-disable react/no-unescaped-entities */
 import { IntLink, ExtLink } from "./SeoLinks";
+import Link from "next/link";
 
 export default function InvestmentSection() {
   return (
@@ -23,6 +24,7 @@ export default function InvestmentSection() {
               className="w-full lg:w-1/2 m-auto mb-6"
               src="/images/investment.webp"
               alt="Investment"
+              title="Sobha Parq City Investment Potential"
               loading="lazy"
             />
   <p>
@@ -72,7 +74,7 @@ export default function InvestmentSection() {
   <h3 className="text-xl font-bold">Sobha Parqcity Rental Income Potential</h3>
 
   <p>
-    Rental income is one factor prospective investors may consider when evaluating a residential property. At Sobha Parq City, the rental potential of individual apartments will depend on the completed development, surrounding residential demand, access to employment destinations, final apartment specifications and the rents tenants are willing to pay.
+    <Link href="/rent" className="seo-internal-link">Rental income</Link> is one factor prospective investors may consider when evaluating a residential property. At Sobha Parq City, the rental potential of individual apartments will depend on the completed development, surrounding residential demand, access to employment destinations, final apartment specifications and the rents tenants are willing to pay.
   </p>
 
   <p>

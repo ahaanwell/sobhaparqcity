@@ -24,6 +24,7 @@ export default function BuilderProfileSection() {
               className="w-full lg:w-1/2 m-auto mb-6"
               src="/images/sobha-group.webp"
               alt="Sobha Group"
+              title="Sobha Group"
               loading="lazy"
             />
   <p><strong>Sobha Parq City Builder Profile</strong> introduces <a href="https://www.sobha.com/" target="_blank" rel="nofollow noopener noreferrer"><b>Sobha Group</b></a>, the developer identified for the proposed residential township on Hennur Main Road in North Bangalore. Understanding the builder's background is an important part of evaluating a residential property, particularly when considering construction standards, project planning, delivery commitments and the overall homebuying experience.</p>

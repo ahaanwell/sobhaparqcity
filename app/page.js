@@ -15,6 +15,7 @@ import ProjectStatusRERASection from "@/components/ProjectStatusRERASection";
 import InvestmentSection from "@/components/InvestmentSection";
 import ReviewsSection from "@/components/ReviewsSection";
 import BuilderProfileSection from "@/components/BuilderProfileSection";
+import TaxesSection from "@/components/TaxesSection";
 const KEYWORDS = [
   "Sobha Parq City",
   "Sobha Parqcity",
@@ -241,6 +242,7 @@ export default function Home() {
     <SpecificationsSection/>
     <ProjectStatusRERASection/>
     <InvestmentSection/>
+    <TaxesSection/>
     <ReviewsSection/>
     <BuilderProfileSection/>
     <FaqSection/>

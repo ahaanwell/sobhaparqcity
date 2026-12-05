@@ -1,5 +1,6 @@
 /* eslint-disable react/no-unescaped-entities */
 import { IntLink, ExtLink } from "./SeoLinks";
+import Link from "next/link";
 
 export default function ProjectStatusRERASection() {
   return (
@@ -23,10 +24,11 @@ export default function ProjectStatusRERASection() {
               className="w-full lg:w-1/2 m-auto mb-6"
               src="/images/rera-project-status.webp"
               alt="Project Status, RERA"
+              title="Sobha Parq City Project Status, RERA and Possession"
               loading="lazy"
             />
   <p>
-    The <strong>Sobha Parq City Project Status, RERA and Possession</strong> details are important for homebuyers evaluating this proposed residential township by Sobha Group on Hennur Main Road, North Bangalore. The project is currently described as being in the pre-launch stage, with its RERA status listed as applied and possession planned for 2031. Buyers should monitor the project's registration and approval progress to understand when formal registration is granted and confirmed construction and possession timelines become available.
+    The <strong>Sobha Parq City Project Status, RERA and Possession</strong> details are important for homebuyers evaluating this proposed residential township by Sobha Group on Hennur Main Road, North Bangalore. The project is currently described as being in the <Link href="/pre-launch-update" className="seo-internal-link">pre-launch stage</Link>, with its <Link href="/rera" className="seo-internal-link">RERA status</Link> listed as applied and <Link href="/possession-date" className="seo-internal-link">possession planned for 2031</Link>. Buyers should monitor the project's registration and approval progress to understand when formal registration is granted and confirmed construction and possession timelines become available.
   </p>
 
   <p>

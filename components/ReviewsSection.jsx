@@ -1,5 +1,6 @@
 /* eslint-disable react/no-unescaped-entities */
 import { IntLink, ExtLink } from "./SeoLinks";
+import Link from "next/link";
 
 export default function ReviewsSection() {
   return (
@@ -23,9 +24,10 @@ export default function ReviewsSection() {
               className="w-full lg:w-1/2 m-auto mb-6"
               src="/images/reviews.webp"
               alt="Reviews"
+              title="Sobha Parq City Reviews"
               loading="lazy"
             />
-  <p><strong>Sobha Parq City Reviews</strong> are an important consideration for prospective homebuyers who want to evaluate the proposed development before making a purchase decision. Buyers typically assess the developer's background, project planning, apartment specifications, location, pricing, expected possession and suitability for their long-term residential needs.</p>
+  <p><Link href="/reviews" className="seo-internal-link">Sobha Parq City Reviews</Link> are an important consideration for prospective homebuyers who want to evaluate the proposed development before making a purchase decision. Buyers typically assess the developer's background, project planning, apartment specifications, location, pricing, expected possession and suitability for their long-term residential needs.</p>
 
   <p>Sobha Parq City is currently described as a pre-launch residential project, with its RERA status listed as applied. The available project information does not include verified resident reviews, confirmed buyer testimonials or an independently established project-specific customer rating. Therefore, a review score or claims about actual residents' experiences should not be presented as confirmed information.</p>
 
@@ -119,7 +121,7 @@ export default function ReviewsSection() {
   <p>Before making a purchase decision, prospective buyers can follow these practical steps to evaluate the project and the developer.</p>
 
   <ul className="list-disc space-y-2 pl-6">
-    <li><strong>Check official project documents:</strong> Verify the RERA registration status, applicable approvals and approved project plans.</li>
+    <li><strong>Check official project documents:</strong> Verify the RERA registration status, applicable approvals and approved <b><a href="https://www.sobhaparqcity.in/project-plan">project plans</a></b>.</li>
     <li><strong>Review completed developments:</strong> Visit relevant completed residential projects by the developer where possible and assess construction finishes, common areas and maintenance.</li>
     <li><strong>Seek credible buyer feedback:</strong> Look for specific, verifiable reviews and distinguish first-hand experiences from promotional statements or unsubstantiated online claims.</li>
     <li><strong>Inspect the proposed apartment:</strong> Review the floor plan, area measurements, specifications and contractual inclusions for the selected unit.</li>

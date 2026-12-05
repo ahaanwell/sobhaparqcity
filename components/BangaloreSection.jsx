@@ -23,7 +23,9 @@ export default function BangaloreSection() {
               className="w-full lg:w-1/2 m-auto mb-6"
               src="/images/bangalore.webp"
               alt="Bangalore city, home of Sobha Parq City Sarjapur"
+              title="Bangalore city, home of Sobha Parq City Sarjapur"
               loading="lazy"
+
             />
         <div className="space-y-6 text-gray-800">
   <p><ExtLink href={`${WIKI}Bangalore`}><strong>Bangalore</strong></ExtLink>, the capital of <ExtLink href={`${WIKI}Karnataka`}>Karnataka</ExtLink>, is one of India's major technology and employment centres and has developed into a large metropolitan residential market. Housing options across the city include apartments, villas, plotted developments, and independent homes, with different corridors serving different buyer requirements.</p>

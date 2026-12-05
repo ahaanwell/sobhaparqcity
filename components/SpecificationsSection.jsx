@@ -23,6 +23,7 @@ export default function SpecificationsSection() {
               className="w-full lg:w-1/2 m-auto mb-6"
               src="/images/specifications.webp"
               alt="Specifications"
+              title="Sobha Parq City Specifications"
               loading="lazy"
             />
   <p>
